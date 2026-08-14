@@ -1,0 +1,6 @@
+{
+  "name": "signal-ticket-clusterer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered support ticket theme clusterer, built with Claude"
+}
